@@ -1,0 +1,12 @@
+{
+  "settings": {
+    "niche": "AI-generated storytelling",
+    "postingIntervalHours": 18,
+    "targetResolution": "4k",
+    "verticalFormat": "9:16",
+    "defaultDurationSeconds": 90,
+    "autoSchedule": true,
+    "requireApprovalBeforePublishing": true
+  },
+  "jobs": []
+}
